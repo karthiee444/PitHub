@@ -1,0 +1,3 @@
+numpy==1.26.4
+pifu-hd
+human_pose_estimator
